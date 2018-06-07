@@ -1,1 +1,1 @@
-- [CNN-LSTM-CRF](https://arxiv.org/pdf/1603.01354.pdf)
+- [CNN-LSTM-CRF: Ma & Hovy, 2016](https://arxiv.org/pdf/1603.01354.pdf)
