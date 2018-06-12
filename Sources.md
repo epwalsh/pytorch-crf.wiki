@@ -1,2 +1,3 @@
-- [CNN-LSTM-CRF: Ma & Hovy, 2016](https://arxiv.org/pdf/1603.01354.pdf)
 - [LSTM-CRF: Huang et. al., 2015](https://arxiv.org/pdf/1508.01991.pdf)
+- [CNN-LSTM-CRF: Chiu & Nichols, 2015](https://arxiv.org/pdf/1511.08308.pdf)
+- [CNN-LSTM-CRF: Ma & Hovy, 2016](https://arxiv.org/pdf/1603.01354.pdf)
