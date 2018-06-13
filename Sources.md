@@ -1,3 +1,5 @@
-- [LSTM-CRF: Huang et. al., 2015](https://arxiv.org/pdf/1508.01991.pdf)
-- [CNN-LSTM-CRF: Chiu & Nichols, 2015](https://arxiv.org/pdf/1511.08308.pdf)
-- [CNN-LSTM-CRF: Ma & Hovy, 2016](https://arxiv.org/pdf/1603.01354.pdf)
+- [Huang et. al., 2015 ](https://arxiv.org/pdf/1508.01991.pdf) (LSTM-CRF)
+- [Chiu & Nichols, 2015](https://arxiv.org/pdf/1511.08308.pdf) (CNN-LSTM-CRF)
+- [Ma & Hovy, 2016](https://arxiv.org/pdf/1603.01354.pdf) (CNN-LSTM-CRF)
+- [Peters et. al., 2017](https://arxiv.org/pdf/1705.00108.pdf)
+- [Liu et. al., 2017](https://arxiv.org/pdf/1709.04109.pdf) (LM-LSTM-CRF)
